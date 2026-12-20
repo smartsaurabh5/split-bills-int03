@@ -5,6 +5,19 @@ A clean, full-stack bill-splitting app for shared trip expenses. Built with **No
 
 ---
 
+## Screenshots
+
+| Groups Dashboard (`Your Groups` + Create Group) | Group Detail (`Goa Trip` + Live Split Preview) |
+| :---: | :---: |
+| ![Groups dashboard](docs/screenshots/groups.png) | ![Group detail with live split preview](docs/screenshots/group-detail.png) |
+
+<p align="center">
+  <strong>Mobile View (390px)</strong><br />
+  <img src="docs/screenshots/mobile-group-detail.png" alt="Mobile view of Goa Trip balances and settlement suggestions" width="280" />
+</p>
+
+---
+
 ## Features
 
 ### Mandatory

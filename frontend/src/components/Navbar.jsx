@@ -10,7 +10,6 @@ export default function Navbar({ user, onLogout }) {
           </span>
           <span className="brand-text">
             <strong>Split Bills</strong>
-            <small>INT-03</small>
           </span>
         </Link>
 

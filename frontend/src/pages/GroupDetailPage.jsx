@@ -414,7 +414,7 @@ export default function GroupDetailPage({ user, onUnauthorized }) {
                   required
                 />
                 <span className="helper-text">
-                  Between ₹1.00 and ₹1,00,000.00. Sent as integer paise.
+                  Between ₹1.00 and ₹1,00,000.00, split equally among members.
                 </span>
               </div>
 
